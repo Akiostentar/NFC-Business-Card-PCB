@@ -48,3 +48,6 @@ A repository containing a custom-made NFC Business card created in KiCad for Day
 ## Screenshots:
 <img width="284" height="436" alt="image" src="https://github.com/user-attachments/assets/fcc2f507-305a-46b0-bc2d-824578b1d440" />
 <img width="284" height="436" alt="image" src="https://github.com/user-attachments/assets/bfb58bdd-ac6e-4b04-877b-58dc3f53591c" />
+<img width="1507" height="841" alt="image" src="https://github.com/user-attachments/assets/7b5fd957-ad68-430d-9f2d-67c94292cf95" />
+
+
